@@ -1,0 +1,15 @@
+.conda/
+.venv/
+**/.conda/
+**/.venv/
+cache/
+data/
+outputs/
+logs/
+reports/
+external/
+dynamic_xray/data/
+dynamic_xray/outputs/
+dynamic_xray/logs/
+dynamic_xray/reports/
+dynamic_xray/external/

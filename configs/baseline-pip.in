@@ -1,0 +1,26 @@
+# Runtime for the gsplat v1.5.3 example trainer on Python 3.10 / Windows.
+# Torch and gsplat are installed from the separately SHA-256-verified local wheels.
+# The two upstream Git dependencies are supplied from their exact pinned source snapshots.
+numpy<2
+filelock
+ninja
+jaxtyping
+rich>=12
+typing-extensions>=4.8.0
+sympy
+jinja2
+fsspec
+networkx
+scipy
+scikit-learn
+tqdm
+imageio
+opencv-python
+tyro>=0.8.8,<1.0
+Pillow
+tensorboard
+tensorly
+PyYAML
+matplotlib
+splines
+viser<1.0
